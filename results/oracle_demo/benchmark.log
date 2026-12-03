@@ -1,0 +1,58 @@
+model v2: model_versions/oracle/model_v2_oracle_s0.pt (sha f7e9289ac446a545), 29705 trainable
+val: 200 fixed windows (seed 1234)
+baseline training set: 1,000,000 samples from 2 train shards (['train_00.npz', 'train_01.npz'])
+ridge: lambda 0 val loss 0.5560
+  mlp epoch 1: train 2.0643 val 0.5916 (best 0.5916) 2s
+  mlp epoch 2: train 0.4041 val 0.3604 (best 0.3604) 3s
+  mlp epoch 3: train 0.2714 val 0.2658 (best 0.2658) 5s
+  mlp epoch 4: train 0.2204 val 0.2334 (best 0.2334) 6s
+  mlp epoch 5: train 0.1982 val 0.2208 (best 0.2208) 8s
+  mlp epoch 6: train 0.1850 val 0.2073 (best 0.2073) 10s
+  mlp epoch 7: train 0.1767 val 0.2033 (best 0.2033) 12s
+  mlp epoch 8: train 0.1708 val 0.1974 (best 0.1974) 13s
+  mlp epoch 9: train 0.1658 val 0.1950 (best 0.1950) 15s
+  mlp epoch 10: train 0.1619 val 0.1940 (best 0.1940) 17s
+  mlp epoch 11: train 0.1586 val 0.1890 (best 0.1890) 19s
+  mlp epoch 12: train 0.1554 val 0.1894 (best 0.1890) 21s
+  mlp epoch 13: train 0.1530 val 0.1828 (best 0.1828) 23s
+  mlp epoch 14: train 0.1506 val 0.1831 (best 0.1828) 25s
+  mlp epoch 15: train 0.1486 val 0.1814 (best 0.1814) 26s
+  mlp epoch 16: train 0.1468 val 0.1799 (best 0.1799) 28s
+  mlp epoch 17: train 0.1454 val 0.1777 (best 0.1777) 30s
+  mlp epoch 18: train 0.1440 val 0.1822 (best 0.1777) 32s
+  mlp epoch 19: train 0.1428 val 0.1776 (best 0.1776) 33s
+  mlp epoch 20: train 0.1418 val 0.1798 (best 0.1776) 35s
+  mlp epoch 21: train 0.1407 val 0.1794 (best 0.1776) 37s
+  mlp epoch 22: train 0.1398 val 0.1813 (best 0.1776) 38s
+  mlp epoch 23: train 0.1391 val 0.1812 (best 0.1776) 40s
+  mlp epoch 24: train 0.1384 val 0.1823 (best 0.1776) 42s
+  mlp epoch 25: train 0.1378 val 0.1796 (best 0.1776) 45s
+  mlp epoch 26: train 0.1373 val 0.1783 (best 0.1776) 46s
+  mlp epoch 27: train 0.1368 val 0.1786 (best 0.1776) 48s
+  mlp epoch 28: train 0.1362 val 0.1794 (best 0.1776) 50s
+  mlp epoch 29: train 0.1358 val 0.1784 (best 0.1776) 52s
+  mlp epoch 30: train 0.1355 val 0.1770 (best 0.1770) 54s
+  mlp epoch 31: train 0.1352 val 0.1780 (best 0.1770) 56s
+  mlp epoch 32: train 0.1349 val 0.1777 (best 0.1770) 58s
+  mlp epoch 33: train 0.1347 val 0.1777 (best 0.1770) 60s
+  mlp epoch 34: train 0.1345 val 0.1770 (best 0.1770) 62s
+  mlp epoch 35: train 0.1344 val 0.1787 (best 0.1770) 63s
+  mlp epoch 36: train 0.1342 val 0.1784 (best 0.1770) 65s
+  mlp epoch 37: train 0.1341 val 0.1778 (best 0.1770) 67s
+  mlp epoch 38: train 0.1341 val 0.1778 (best 0.1770) 69s
+  mlp epoch 39: train 0.1340 val 0.1779 (best 0.1770) 72s
+  mlp epoch 40: train 0.1340 val 0.1779 (best 0.1770) 73s
+mlp: 31045 parameters, best val 0.1770
+mlp_refit: lambda 0.0003, filtered features False, val loss 0.0416
+val loss: nominal 1.1511  ridge 0.5560  mlp 0.1770  mlp_refit 0.0416  metal_v2 0.0238
+true-parameter floor: norm loss 0.0150
+parity with test/run_test.py: run_test 0.023495 vs benchmark 0.023495
+TEST nominal    norm loss 1.2406 [1.0196, 1.5083]  RMSE Fx 1.748 Fy 1.711 Fz 3.434 tau_a1 0.471 tau_a2 0.404
+TEST ridge      norm loss 0.5629 [0.4339, 0.7100]  RMSE Fx 0.292 Fy 0.198 Fz 3.004 tau_a1 0.366 tau_a2 0.315
+TEST mlp        norm loss 0.1939 [0.1500, 0.2571]  RMSE Fx 0.222 Fy 0.197 Fz 2.241 tau_a1 0.176 tau_a2 0.150
+TEST mlp_refit  norm loss 0.0401 [0.0338, 0.0479]  RMSE Fx 0.332 Fy 0.193 Fz 0.948 tau_a1 0.071 tau_a2 0.054
+TEST metal_v2   norm loss 0.0235 [0.0213, 0.0259]  RMSE Fx 0.392 Fy 0.402 Fz 0.363 tau_a1 0.012 tau_a2 0.007
+support 0.5 s: nominal 1.2765  ridge 0.6307  mlp 0.1880  mlp_refit 0.0705  metal_v2 0.0408
+support 2.0 s: nominal 1.4022  ridge 0.6111  mlp 0.1743  mlp_refit 0.0350  metal_v2 0.0199
+streaming whole-episode norm loss: nominal 1.1996  ridge 0.5296  mlp 0.1770  mlp_refit 0.1671  metal_v2 0.1534
+done in 167s -> /home/claude/work/MetaL_benchmark_viz/results/oracle_demo

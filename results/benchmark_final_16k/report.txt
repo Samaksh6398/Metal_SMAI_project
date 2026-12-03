@@ -1,0 +1,33 @@
+=== benchmark (13:37)
++ /home/samaksh/miniconda3/envs/metal_viz/bin/python -W ignore analysis/final_benchmark.py --runs results/benchmark_final_16k/s0 results/benchmark_final_16k/s1 results/benchmark_final_16k/s2
+Test loss, 3 training seeds of the final model (Meta-L: mean, per seed in brackets)
+  true-parameter floor   0.0150
+  Meta-L v2 (ours)       0.0161  [0.0162, 0.0161, 0.0161]
+  mlp_refit              0.0410
+  mlp                    0.1943
+  ridge                  0.5629
+  nominal                1.2406
+
+Best baseline: mlp_refit. Meta-L is 2.54x lower (61 % less); per seed 2.54x, 2.55x, 2.54x
+Meta-L / floor = 1.074 (within 7.4 % of the floor)
+
+By payload carried (test loss; Meta-L mean over seeds):
+                empty (0 kg)      0-0.4 kg    0.4-0.8 kg   max/min
+  nominal             0.4459        1.0289        4.2129   9.4x
+  ridge               0.2369        0.2558        2.0272   8.6x
+  mlp                 0.1060        0.2468        0.4401   4.2x
+  mlp_refit           0.0344        0.0406        0.0646   1.9x
+  metal_v2            0.0171        0.0146        0.0146   1.2x
+
+RMSE per row: MLP vs the true-parameter floor (rows where the MLP is below the floor are flagged)
+  Fx      MLP 0.221  floor 0.329   <- below the floor
+  Fy      MLP 0.195  floor 0.300   <- below the floor
+  Fz      MLP 2.243  floor 0.326
+  tau_a1  MLP 0.176  floor 0.003
+  tau_a2  MLP 0.150  floor 0.003
+
+Paired test vs Meta-L (episode = unit; Wilcoxon on per-episode means), per training seed:
+  nominal      p = 9.5e-23, 9.5e-23, 9.5e-23   Meta-L better on 128, 128, 128 of 128 drones
+  ridge        p = 1.1e-22, 1.1e-22, 1.1e-22   Meta-L better on 126, 126, 126 of 128 drones
+  mlp          p = 8.1e-22, 7.2e-22, 7.9e-22   Meta-L better on 120, 120, 120 of 128 drones
+  mlp_refit    p = 2.7e-12, 2.4e-12, 2.6e-12   Meta-L better on 93, 95, 93 of 128 drones

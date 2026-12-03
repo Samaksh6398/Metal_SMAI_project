@@ -1,0 +1,20 @@
+# One environment for everything in this repo: the Streamlit dashboard, the figure/video scripts, the OOD lab
+# (Qt app and fallback) and the six-drone live demo. The Python packages are listed once, in the two requirements files.
+#
+#   conda env create -f environment.yml
+#   conda activate metal_viz
+#
+# Linux. System libraries the Qt app needs are listed in README.md.
+name: metal_viz
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - tk                  # matplotlib's TkAgg backend for the fallback app's panel (demo/ood_lab.py)
+  - ffmpeg              # make_video.py writes mp4 through the ffmpeg executable
+  - pip:
+      - -r requirements.txt         # dashboard, figures, video
+      - -r demo/requirements.txt    # physics, models, Qt app (CPU torch)
+variables:
+  PYTHONNOUSERSITE: "1"             # set on `conda activate`: ~/.local packages (e.g. from ROS) must not shadow the env's

@@ -1,0 +1,15 @@
+# demo/ (OOD lab, Qt app, six-drone demo) and the training / evaluation code in MetaL/, on top of ../requirements.txt.
+# environment.yml installs both files.
+--extra-index-url https://download.pytorch.org/whl/cpu
+mujoco>=3.2            # Python 3.10 gets 3.x; 4.x needs Python >= 3.11 (the code supports both)
+torch                  # the CPU build (index above) is enough: the models are small
+numpy
+scipy
+matplotlib             # the fallback app's panel (ood_lab.py) needs a GUI backend (Tk ships with conda Python)
+imageio-ffmpeg         # ffmpeg binary for Record / --video (or: sudo apt install ffmpeg)
+pillow                 # frame writing for Record / --video
+PyOpenGL               # mujoco.egl / mujoco.osmesa offscreen rendering (Qt 3D view, recordings)
+# ---- the Qt app (ood_lab_qt.py)
+PySide6-Essentials==6.9.3   # pinned: 6.12.0 + pyqtgraph aborts with "Fatal Python error: none_dealloc" in PlotCurveItem.paint
+pyqtgraph>=0.13
+# Qt >= 6.5 on X11 also needs a system library:  sudo apt install libxcb-cursor0

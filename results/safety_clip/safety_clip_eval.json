@@ -1,0 +1,2160 @@
+{
+ "methods": [
+  "nominal",
+  "ridge",
+  "mlp",
+  "mlp_refit",
+  "metal_v2",
+  "metal_pi"
+ ],
+ "clipped": [
+  "ridge",
+  "mlp",
+  "mlp_refit"
+ ],
+ "clip_sigma": 2.0,
+ "seconds": 15.0,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "conditions": {
+  "Default fig-8": {
+   "family": "fig8_vertical",
+   "speed": 1.0,
+   "base_mass": 2.2,
+   "payload": 0.0,
+   "link_scale": 1.0,
+   "models_know": false
+  },
+  "In distribution": {
+   "family": "multisine",
+   "speed": 1.0,
+   "base_mass": 2.2,
+   "payload": 0.3,
+   "link_scale": 1.0,
+   "models_know": false
+  },
+  "Heavy payload 1.2 kg": {
+   "family": "multisine",
+   "speed": 1.0,
+   "base_mass": 2.2,
+   "payload": 1.2,
+   "link_scale": 1.0,
+   "models_know": false
+  },
+  "Heavy drone 3.0 kg": {
+   "family": "multisine",
+   "speed": 1.0,
+   "base_mass": 3.0,
+   "payload": 0.3,
+   "link_scale": 1.0,
+   "models_know": false
+  },
+  "Fast 2x": {
+   "family": "multisine",
+   "speed": 2.0,
+   "base_mass": 2.2,
+   "payload": 0.3,
+   "link_scale": 1.0,
+   "models_know": false
+  },
+  "Everything OOD": {
+   "family": "steps",
+   "speed": 1.3,
+   "base_mass": 2.6,
+   "payload": 1.0,
+   "link_scale": 1.8,
+   "models_know": false
+  }
+ },
+ "note": "RMSE in cm from t = 2 s while flying (None = crashed); k chosen on dev seeds 100-102",
+ "total": {
+  "baseline_flights": 180,
+  "baseline_crashes_clip_off": 126,
+  "baseline_crashes_clip_on": 5,
+  "unclipped_drones_identical": true
+ },
+ "stats": {
+  "Default fig-8": {
+   "clip_off": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 3.012385162016774
+    },
+    "ridge": {
+     "crashes": 10,
+     "n": 10,
+     "rmse_median": null
+    },
+    "mlp": {
+     "crashes": 3,
+     "n": 10,
+     "rmse_median": 124.86639217516695
+    },
+    "mlp_refit": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 80.50401383447573
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 2.8752124629818283
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 2.843184881615497
+    }
+   },
+   "clip_on": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 3.012385162016774
+    },
+    "ridge": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 45.640204089245785,
+     "clip_active_frac_median": 0.9333333333333333,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 14.904052900863975
+    },
+    "mlp": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 63.079789815487224,
+     "clip_active_frac_median": 0.94,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 20.7234668058281
+    },
+    "mlp_refit": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 51.87193359734596,
+     "clip_active_frac_median": 0.8936666666666666,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 16.982902183295337
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 2.8752124629818283
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 2.843184881615497
+    }
+   }
+  },
+  "In distribution": {
+   "clip_off": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 13.908066645835522
+    },
+    "ridge": {
+     "crashes": 10,
+     "n": 10,
+     "rmse_median": null
+    },
+    "mlp": {
+     "crashes": 7,
+     "n": 10,
+     "rmse_median": 130.38941854964818
+    },
+    "mlp_refit": {
+     "crashes": 1,
+     "n": 10,
+     "rmse_median": 91.65741236454294
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 3.756382155330251
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 3.0516785772071504
+    }
+   },
+   "clip_on": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 13.908066645835522
+    },
+    "ridge": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 73.98121220032593,
+     "clip_active_frac_median": 0.9336666666666666,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 5.291860210314171
+    },
+    "mlp": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 70.32886087802964,
+     "clip_active_frac_median": 0.9283333333333333,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 5.083799945802522
+    },
+    "mlp_refit": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 62.27112965040133,
+     "clip_active_frac_median": 0.9206666666666666,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 4.467638790290657
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 3.756382155330251
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 3.0516785772071504
+    }
+   }
+  },
+  "Heavy payload 1.2 kg": {
+   "clip_off": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 62.74342977619723
+    },
+    "ridge": {
+     "crashes": 10,
+     "n": 10,
+     "rmse_median": null
+    },
+    "mlp": {
+     "crashes": 8,
+     "n": 10,
+     "rmse_median": 189.40947880873836
+    },
+    "mlp_refit": {
+     "crashes": 8,
+     "n": 10,
+     "rmse_median": 133.72189507278136
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 33.13340553969171
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 11.857037142611532
+    }
+   },
+   "clip_on": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 62.74342977619723
+    },
+    "ridge": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 121.7416351376034,
+     "clip_active_frac_median": 0.9430000000000001,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 1.9407834301919975
+    },
+    "mlp": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 113.14937242994878,
+     "clip_active_frac_median": 0.9236666666666666,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 1.802303806063279
+    },
+    "mlp_refit": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 85.95842132856691,
+     "clip_active_frac_median": 0.9716666666666667,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 1.369923700976873
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 33.13340553969171
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 11.857037142611532
+    }
+   }
+  },
+  "Heavy drone 3.0 kg": {
+   "clip_off": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 55.89436519962836
+    },
+    "ridge": {
+     "crashes": 10,
+     "n": 10,
+     "rmse_median": null
+    },
+    "mlp": {
+     "crashes": 7,
+     "n": 10,
+     "rmse_median": 174.8163294909512
+    },
+    "mlp_refit": {
+     "crashes": 4,
+     "n": 10,
+     "rmse_median": 119.48346935279882
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 10.833472036676174
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 9.85311097744085
+    }
+   },
+   "clip_on": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 55.89436519962836
+    },
+    "ridge": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 125.76416881225626,
+     "clip_active_frac_median": 0.9153333333333333,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 2.2492274095450027
+    },
+    "mlp": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 113.05977675976669,
+     "clip_active_frac_median": 0.9126666666666666,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 2.024381936349969
+    },
+    "mlp_refit": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 83.8602254930022,
+     "clip_active_frac_median": 0.9326666666666666,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 1.5023927225029665
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 10.833472036676174
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 9.85311097744085
+    }
+   }
+  },
+  "Fast 2x": {
+   "clip_off": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 16.284910336749153
+    },
+    "ridge": {
+     "crashes": 10,
+     "n": 10,
+     "rmse_median": null
+    },
+    "mlp": {
+     "crashes": 7,
+     "n": 10,
+     "rmse_median": 136.8898273239741
+    },
+    "mlp_refit": {
+     "crashes": 1,
+     "n": 10,
+     "rmse_median": 97.00377535319551
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 6.650451567242074
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 6.34504825597995
+    }
+   },
+   "clip_on": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 16.284910336749153
+    },
+    "ridge": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 77.67931340731256,
+     "clip_active_frac_median": 0.9683333333333333,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 4.692786851587384
+    },
+    "mlp": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 73.56853890797716,
+     "clip_active_frac_median": 0.9623333333333334,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 4.545309119327644
+    },
+    "mlp_refit": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 65.84597293399314,
+     "clip_active_frac_median": 0.9453333333333334,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 4.019958871940117
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 6.650451567242074
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 6.34504825597995
+    }
+   }
+  },
+  "Everything OOD": {
+   "clip_off": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 105.40717993855088
+    },
+    "ridge": {
+     "crashes": 10,
+     "n": 10,
+     "rmse_median": null
+    },
+    "mlp": {
+     "crashes": 10,
+     "n": 10,
+     "rmse_median": null
+    },
+    "mlp_refit": {
+     "crashes": 10,
+     "n": 10,
+     "rmse_median": null
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 41.09447496659327
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 25.71371777263488
+    }
+   },
+   "clip_on": {
+    "nominal": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 105.40717993855088
+    },
+    "ridge": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 153.4612368804418,
+     "clip_active_frac_median": 0.9313333333333333,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 1.4568803132293313
+    },
+    "mlp": {
+     "crashes": 5,
+     "n": 10,
+     "rmse_median": 160.97920682422722,
+     "clip_active_frac_median": 0.9123333333333333,
+     "worse_than_nominal_in": 5,
+     "ratio_to_nominal_median": 1.5272284944449546
+    },
+    "mlp_refit": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 116.76329515596532,
+     "clip_active_frac_median": 0.9933333333333333,
+     "worse_than_nominal_in": 10,
+     "ratio_to_nominal_median": 1.1078073055238238
+    },
+    "metal_v2": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 41.09447496659327
+    },
+    "metal_pi": {
+     "crashes": 0,
+     "n": 10,
+     "rmse_median": 25.71371777263488
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "condition": "Default fig-8",
+   "seed": 0,
+   "clip": false,
+   "rmse_nominal": 3.0871917931091915,
+   "rmse_ridge": null,
+   "rmse_mlp": 125.37057440388398,
+   "rmse_mlp_refit": 81.54440502401569,
+   "rmse_metal_v2": 2.9946584035517305,
+   "rmse_metal_pi": 3.1657463559239667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 0,
+   "clip": true,
+   "rmse_nominal": 3.0871917931091915,
+   "rmse_ridge": 42.07278447369542,
+   "rmse_mlp": 63.24539127839185,
+   "rmse_mlp_refit": 56.95417209876265,
+   "rmse_metal_v2": 2.9946584035517305,
+   "rmse_metal_pi": 3.1657463559239667,
+   "clip_frac_ridge": 0.9266666666666666,
+   "clip_frac_mlp": 0.94,
+   "clip_frac_mlp_refit": 0.9233333333333333,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 1,
+   "clip": false,
+   "rmse_nominal": 3.0189741721134524,
+   "rmse_ridge": null,
+   "rmse_mlp": 125.87730775977002,
+   "rmse_mlp_refit": 64.37090560859642,
+   "rmse_metal_v2": 2.901358374789224,
+   "rmse_metal_pi": 2.8519335311202543,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 1,
+   "clip": true,
+   "rmse_nominal": 3.0189741721134524,
+   "rmse_ridge": 39.37504687832116,
+   "rmse_mlp": 63.068203863805394,
+   "rmse_mlp_refit": 53.43647044772172,
+   "rmse_metal_v2": 2.901358374789224,
+   "rmse_metal_pi": 2.8519335311202543,
+   "clip_frac_ridge": 0.914,
+   "clip_frac_mlp": 0.94,
+   "clip_frac_mlp_refit": 0.89,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 2,
+   "clip": false,
+   "rmse_nominal": 2.9865287583220295,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 66.71728208431404,
+   "rmse_metal_v2": 2.959714510046373,
+   "rmse_metal_pi": 2.8344362321107393,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 2,
+   "clip": true,
+   "rmse_nominal": 2.9865287583220295,
+   "rmse_ridge": 48.40222621217742,
+   "rmse_mlp": 60.08986011632365,
+   "rmse_mlp_refit": 45.8747296101219,
+   "rmse_metal_v2": 2.959714510046373,
+   "rmse_metal_pi": 2.8344362321107393,
+   "clip_frac_ridge": 0.9446666666666667,
+   "clip_frac_mlp": 0.9413333333333334,
+   "clip_frac_mlp_refit": 0.8246666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 3,
+   "clip": false,
+   "rmse_nominal": 3.0622269481469333,
+   "rmse_ridge": null,
+   "rmse_mlp": 124.86639217516695,
+   "rmse_mlp_refit": 83.42318691149478,
+   "rmse_metal_v2": 2.862348891077385,
+   "rmse_metal_pi": 2.833166491180679,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 3,
+   "clip": true,
+   "rmse_nominal": 3.0622269481469333,
+   "rmse_ridge": 43.341834340584036,
+   "rmse_mlp": 63.36735446054681,
+   "rmse_mlp_refit": 51.174096053310215,
+   "rmse_metal_v2": 2.862348891077385,
+   "rmse_metal_pi": 2.833166491180679,
+   "clip_frac_ridge": 0.9293333333333333,
+   "clip_frac_mlp": 0.942,
+   "clip_frac_mlp_refit": 0.9053333333333333,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 4,
+   "clip": false,
+   "rmse_nominal": 3.0024314787008572,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 85.01013910017934,
+   "rmse_metal_v2": 2.8465951510117318,
+   "rmse_metal_pi": 2.8742915980764403,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 4,
+   "clip": true,
+   "rmse_nominal": 3.0024314787008572,
+   "rmse_ridge": 48.34571105590528,
+   "rmse_mlp": 63.52935361592464,
+   "rmse_mlp_refit": 51.28150785935717,
+   "rmse_metal_v2": 2.8465951510117318,
+   "rmse_metal_pi": 2.8742915980764403,
+   "clip_frac_ridge": 0.9446666666666667,
+   "clip_frac_mlp": 0.94,
+   "clip_frac_mlp_refit": 0.8973333333333333,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 5,
+   "clip": false,
+   "rmse_nominal": 3.0029186349916825,
+   "rmse_ridge": null,
+   "rmse_mlp": 108.76996390652147,
+   "rmse_mlp_refit": 79.62727476899256,
+   "rmse_metal_v2": 2.797339636755154,
+   "rmse_metal_pi": 2.8336948119702257,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 5,
+   "clip": true,
+   "rmse_nominal": 3.0029186349916825,
+   "rmse_ridge": 38.102854004952306,
+   "rmse_mlp": 63.091375767169055,
+   "rmse_mlp_refit": 52.81152436765145,
+   "rmse_metal_v2": 2.797339636755154,
+   "rmse_metal_pi": 2.8336948119702257,
+   "clip_frac_ridge": 0.9186666666666666,
+   "clip_frac_mlp": 0.9326666666666666,
+   "clip_frac_mlp_refit": 0.9,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 6,
+   "clip": false,
+   "rmse_nominal": 3.0057961519200953,
+   "rmse_ridge": null,
+   "rmse_mlp": 115.79898200666017,
+   "rmse_mlp_refit": 80.5555392676305,
+   "rmse_metal_v2": 2.868067918219891,
+   "rmse_metal_pi": 2.995493645380177,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 6,
+   "clip": true,
+   "rmse_nominal": 3.0057961519200953,
+   "rmse_ridge": 47.93857383790753,
+   "rmse_mlp": 58.8169844395687,
+   "rmse_mlp_refit": 48.90009285580186,
+   "rmse_metal_v2": 2.868067918219891,
+   "rmse_metal_pi": 2.995493645380177,
+   "clip_frac_ridge": 0.9413333333333334,
+   "clip_frac_mlp": 0.9153333333333333,
+   "clip_frac_mlp_refit": 0.8446666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 7,
+   "clip": false,
+   "rmse_nominal": 3.0784947117976484,
+   "rmse_ridge": null,
+   "rmse_mlp": 125.69411399619106,
+   "rmse_mlp_refit": 80.74722174027087,
+   "rmse_metal_v2": 2.882357007743765,
+   "rmse_metal_pi": 2.409970152134965,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 7,
+   "clip": true,
+   "rmse_nominal": 3.0784947117976484,
+   "rmse_ridge": 38.18553706681582,
+   "rmse_mlp": 62.82656526775923,
+   "rmse_mlp_refit": 51.81343804974413,
+   "rmse_metal_v2": 2.882357007743765,
+   "rmse_metal_pi": 2.409970152134965,
+   "clip_frac_ridge": 0.9266666666666666,
+   "clip_frac_mlp": 0.9366666666666666,
+   "clip_frac_mlp_refit": 0.8893333333333333,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 8,
+   "clip": false,
+   "rmse_nominal": 3.075388396728861,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 76.97744737494855,
+   "rmse_metal_v2": 2.9012809672354765,
+   "rmse_metal_pi": 3.2061560727246543,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 8,
+   "clip": true,
+   "rmse_nominal": 3.075388396728861,
+   "rmse_ridge": 48.143385206734116,
+   "rmse_mlp": 63.90181399747627,
+   "rmse_mlp_refit": 51.93042914494779,
+   "rmse_metal_v2": 2.9012809672354765,
+   "rmse_metal_pi": 3.2061560727246543,
+   "clip_frac_ridge": 0.9466666666666667,
+   "clip_frac_mlp": 0.9426666666666667,
+   "clip_frac_mlp_refit": 0.89,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 9,
+   "clip": false,
+   "rmse_nominal": 2.9966112246786327,
+   "rmse_ridge": null,
+   "rmse_mlp": 113.80041609288809,
+   "rmse_mlp_refit": 80.45248840132098,
+   "rmse_metal_v2": 2.7102695422127328,
+   "rmse_metal_pi": 2.7191274952803095,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Default fig-8",
+   "seed": 9,
+   "clip": true,
+   "rmse_nominal": 2.9966112246786327,
+   "rmse_ridge": 48.2576861952416,
+   "rmse_mlp": 62.190793026947674,
+   "rmse_mlp_refit": 52.904898896115014,
+   "rmse_metal_v2": 2.7102695422127328,
+   "rmse_metal_pi": 2.7191274952803095,
+   "clip_frac_ridge": 0.9373333333333334,
+   "clip_frac_mlp": 0.9326666666666666,
+   "clip_frac_mlp_refit": 0.9193333333333333,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 0,
+   "clip": false,
+   "rmse_nominal": 13.942776321238028,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 88.66174380338202,
+   "rmse_metal_v2": 3.6742608189132864,
+   "rmse_metal_pi": 2.9385855365296587,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 0,
+   "clip": true,
+   "rmse_nominal": 13.942776321238028,
+   "rmse_ridge": 73.45271444100072,
+   "rmse_mlp": 68.36778425723718,
+   "rmse_mlp_refit": 58.347381958466705,
+   "rmse_metal_v2": 3.6742608189132864,
+   "rmse_metal_pi": 2.9385855365296587,
+   "clip_frac_ridge": 0.9213333333333333,
+   "clip_frac_mlp": 0.916,
+   "clip_frac_mlp_refit": 0.8906666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 1,
+   "clip": false,
+   "rmse_nominal": 13.624375452978088,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 76.91093170812195,
+   "rmse_metal_v2": 3.442324456191561,
+   "rmse_metal_pi": 3.0666997679839842,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 1,
+   "clip": true,
+   "rmse_nominal": 13.624375452978088,
+   "rmse_ridge": 74.79953925738316,
+   "rmse_mlp": 70.01467951100416,
+   "rmse_mlp_refit": 65.82925101062996,
+   "rmse_metal_v2": 3.442324456191561,
+   "rmse_metal_pi": 3.0666997679839842,
+   "clip_frac_ridge": 0.9386666666666666,
+   "clip_frac_mlp": 0.9246666666666666,
+   "clip_frac_mlp_refit": 0.9186666666666666,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 2,
+   "clip": false,
+   "rmse_nominal": 13.78890350266435,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 80.74038590958759,
+   "rmse_metal_v2": 3.6548715341027576,
+   "rmse_metal_pi": 2.7653058121993457,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 2,
+   "clip": true,
+   "rmse_nominal": 13.78890350266435,
+   "rmse_ridge": 74.46554558681174,
+   "rmse_mlp": 69.05233242345173,
+   "rmse_mlp_refit": 62.47780500917601,
+   "rmse_metal_v2": 3.6548715341027576,
+   "rmse_metal_pi": 2.7653058121993457,
+   "clip_frac_ridge": 0.9266666666666666,
+   "clip_frac_mlp": 0.9286666666666666,
+   "clip_frac_mlp_refit": 0.9206666666666666,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 3,
+   "clip": false,
+   "rmse_nominal": 13.955961487524652,
+   "rmse_ridge": null,
+   "rmse_mlp": 130.38941854964818,
+   "rmse_mlp_refit": 85.40261068778236,
+   "rmse_metal_v2": 3.754452004893502,
+   "rmse_metal_pi": 3.0366573864303166,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 3,
+   "clip": true,
+   "rmse_nominal": 13.955961487524652,
+   "rmse_ridge": 73.7823174114617,
+   "rmse_mlp": 75.42208869501442,
+   "rmse_mlp_refit": 62.064454291626646,
+   "rmse_metal_v2": 3.754452004893502,
+   "rmse_metal_pi": 3.0366573864303166,
+   "clip_frac_ridge": 0.9406666666666667,
+   "clip_frac_mlp": 0.9453333333333334,
+   "clip_frac_mlp_refit": 0.9373333333333334,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 4,
+   "clip": false,
+   "rmse_nominal": 13.80638024371986,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 105.41455444990089,
+   "rmse_metal_v2": 3.6440829423673105,
+   "rmse_metal_pi": 3.2226908768640143,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 4,
+   "clip": true,
+   "rmse_nominal": 13.80638024371986,
+   "rmse_ridge": 72.37838720738841,
+   "rmse_mlp": 75.39676579022868,
+   "rmse_mlp_refit": 68.56438840819918,
+   "rmse_metal_v2": 3.6440829423673105,
+   "rmse_metal_pi": 3.2226908768640143,
+   "clip_frac_ridge": 0.9293333333333333,
+   "clip_frac_mlp": 0.9373333333333334,
+   "clip_frac_mlp_refit": 0.9273333333333333,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 5,
+   "clip": false,
+   "rmse_nominal": 13.938323202058871,
+   "rmse_ridge": null,
+   "rmse_mlp": 127.41402774596537,
+   "rmse_mlp_refit": 92.7187228655713,
+   "rmse_metal_v2": 3.9602301128027593,
+   "rmse_metal_pi": 3.2235535881082176,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 5,
+   "clip": true,
+   "rmse_nominal": 13.938323202058871,
+   "rmse_ridge": 72.2902814068467,
+   "rmse_mlp": 68.55029419027898,
+   "rmse_mlp_refit": 57.157069097095146,
+   "rmse_metal_v2": 3.9602301128027593,
+   "rmse_metal_pi": 3.2235535881082176,
+   "clip_frac_ridge": 0.9333333333333333,
+   "clip_frac_mlp": 0.8893333333333333,
+   "clip_frac_mlp_refit": 0.916,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 6,
+   "clip": false,
+   "rmse_nominal": 13.74407016051214,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 96.89755747264121,
+   "rmse_metal_v2": 3.850587790779524,
+   "rmse_metal_pi": 3.2398513703701073,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 6,
+   "clip": true,
+   "rmse_nominal": 13.74407016051214,
+   "rmse_ridge": 74.5926740497433,
+   "rmse_mlp": 70.91704661043204,
+   "rmse_mlp_refit": 60.801599176553076,
+   "rmse_metal_v2": 3.850587790779524,
+   "rmse_metal_pi": 3.2398513703701073,
+   "clip_frac_ridge": 0.9486666666666667,
+   "clip_frac_mlp": 0.934,
+   "clip_frac_mlp_refit": 0.922,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 7,
+   "clip": false,
+   "rmse_nominal": 14.144928435899931,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 91.65741236454294,
+   "rmse_metal_v2": 3.993758046741283,
+   "rmse_metal_pi": 2.7554869776627635,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 7,
+   "clip": true,
+   "rmse_nominal": 14.144928435899931,
+   "rmse_ridge": 74.92462087067415,
+   "rmse_mlp": 70.64304224505513,
+   "rmse_mlp_refit": 63.18941389427145,
+   "rmse_metal_v2": 3.993758046741283,
+   "rmse_metal_pi": 2.7554869776627635,
+   "clip_frac_ridge": 0.934,
+   "clip_frac_mlp": 0.9326666666666666,
+   "clip_frac_mlp_refit": 0.9193333333333333,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 8,
+   "clip": false,
+   "rmse_nominal": 13.886546047607407,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 3.758312305767,
+   "rmse_metal_pi": 2.8730744894770144,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 8,
+   "clip": true,
+   "rmse_nominal": 13.886546047607407,
+   "rmse_ridge": 74.18010698919016,
+   "rmse_mlp": 69.83088886386022,
+   "rmse_mlp_refit": 62.04499721150836,
+   "rmse_metal_v2": 3.758312305767,
+   "rmse_metal_pi": 2.8730744894770144,
+   "clip_frac_ridge": 0.9346666666666666,
+   "clip_frac_mlp": 0.9206666666666666,
+   "clip_frac_mlp_refit": 0.9206666666666666,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 9,
+   "clip": false,
+   "rmse_nominal": 13.929587244063638,
+   "rmse_ridge": null,
+   "rmse_mlp": 132.17126559991038,
+   "rmse_mlp_refit": 118.09862960767083,
+   "rmse_metal_v2": 3.7994149772431154,
+   "rmse_metal_pi": 3.3412593937619453,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "In distribution",
+   "seed": 9,
+   "clip": true,
+   "rmse_nominal": 13.929587244063638,
+   "rmse_ridge": 73.36090483928001,
+   "rmse_mlp": 75.19813232803538,
+   "rmse_mlp_refit": 63.76967795705898,
+   "rmse_metal_v2": 3.7994149772431154,
+   "rmse_metal_pi": 3.3412593937619453,
+   "clip_frac_ridge": 0.932,
+   "clip_frac_mlp": 0.928,
+   "clip_frac_mlp_refit": 0.9246666666666666,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 0,
+   "clip": false,
+   "rmse_nominal": 62.90412347491618,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 33.12737324542246,
+   "rmse_metal_pi": 11.87622084924155,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 0,
+   "clip": true,
+   "rmse_nominal": 62.90412347491618,
+   "rmse_ridge": 121.55752141881572,
+   "rmse_mlp": 119.50964292696229,
+   "rmse_mlp_refit": 82.24763790291009,
+   "rmse_metal_v2": 33.12737324542246,
+   "rmse_metal_pi": 11.87622084924155,
+   "clip_frac_ridge": 0.9393333333333334,
+   "clip_frac_mlp": 0.9086666666666666,
+   "clip_frac_mlp_refit": 0.9686666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 1,
+   "clip": false,
+   "rmse_nominal": 62.65216196680233,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 124.42258204568468,
+   "rmse_metal_v2": 32.63733282576779,
+   "rmse_metal_pi": 11.850487062969451,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 1,
+   "clip": true,
+   "rmse_nominal": 62.65216196680233,
+   "rmse_ridge": 121.92574885639107,
+   "rmse_mlp": 105.59421213732966,
+   "rmse_mlp_refit": 85.2790775582698,
+   "rmse_metal_v2": 32.63733282576779,
+   "rmse_metal_pi": 11.850487062969451,
+   "clip_frac_ridge": 0.9513333333333334,
+   "clip_frac_mlp": 0.9313333333333333,
+   "clip_frac_mlp_refit": 0.9726666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 2,
+   "clip": false,
+   "rmse_nominal": 62.741673835098474,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 33.586150168820204,
+   "rmse_metal_pi": 11.945347987676906,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 2,
+   "clip": true,
+   "rmse_nominal": 62.741673835098474,
+   "rmse_ridge": 123.49760292578426,
+   "rmse_mlp": 105.1425635551684,
+   "rmse_mlp_refit": 91.06423010517068,
+   "rmse_metal_v2": 33.586150168820204,
+   "rmse_metal_pi": 11.945347987676906,
+   "clip_frac_ridge": 0.9446666666666667,
+   "clip_frac_mlp": 0.928,
+   "clip_frac_mlp_refit": 0.9706666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 3,
+   "clip": false,
+   "rmse_nominal": 62.80961593304447,
+   "rmse_ridge": null,
+   "rmse_mlp": 196.00322346486837,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 32.99569454605952,
+   "rmse_metal_pi": 11.823248643834624,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 3,
+   "clip": true,
+   "rmse_nominal": 62.80961593304447,
+   "rmse_ridge": 123.74753345508253,
+   "rmse_mlp": 126.5249740517024,
+   "rmse_mlp_refit": 86.67217769176578,
+   "rmse_metal_v2": 32.99569454605952,
+   "rmse_metal_pi": 11.823248643834624,
+   "clip_frac_ridge": 0.9433333333333334,
+   "clip_frac_mlp": 0.9293333333333333,
+   "clip_frac_mlp_refit": 0.9813333333333333,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 4,
+   "clip": false,
+   "rmse_nominal": 62.84036840534147,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 33.09368845708124,
+   "rmse_metal_pi": 12.079688588702053,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 4,
+   "clip": true,
+   "rmse_nominal": 62.84036840534147,
+   "rmse_ridge": 118.37993118425717,
+   "rmse_mlp": 125.49133449424585,
+   "rmse_mlp_refit": 86.63776509886401,
+   "rmse_metal_v2": 33.09368845708124,
+   "rmse_metal_pi": 12.079688588702053,
+   "clip_frac_ridge": 0.9246666666666666,
+   "clip_frac_mlp": 0.9146666666666666,
+   "clip_frac_mlp_refit": 0.9753333333333334,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 5,
+   "clip": false,
+   "rmse_nominal": 62.745185717295996,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 33.31742983012624,
+   "rmse_metal_pi": 11.804392450993944,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 5,
+   "clip": true,
+   "rmse_nominal": 62.745185717295996,
+   "rmse_ridge": 118.99601394204988,
+   "rmse_mlp": 122.2081690967973,
+   "rmse_mlp_refit": 85.0706133088178,
+   "rmse_metal_v2": 33.31742983012624,
+   "rmse_metal_pi": 11.804392450993944,
+   "clip_frac_ridge": 0.9346666666666666,
+   "clip_frac_mlp": 0.9006666666666666,
+   "clip_frac_mlp_refit": 0.9713333333333334,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 6,
+   "clip": false,
+   "rmse_nominal": 62.59222527271,
+   "rmse_ridge": null,
+   "rmse_mlp": 182.81573415260831,
+   "rmse_mlp_refit": 143.02120809987804,
+   "rmse_metal_v2": 33.13943783396096,
+   "rmse_metal_pi": 11.863587222253612,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 6,
+   "clip": true,
+   "rmse_nominal": 62.59222527271,
+   "rmse_ridge": 122.89063045088548,
+   "rmse_mlp": 106.70333471830678,
+   "rmse_mlp_refit": 83.57906902922669,
+   "rmse_metal_v2": 33.13943783396096,
+   "rmse_metal_pi": 11.863587222253612,
+   "clip_frac_ridge": 0.9513333333333334,
+   "clip_frac_mlp": 0.9413333333333334,
+   "clip_frac_mlp_refit": 0.974,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 7,
+   "clip": false,
+   "rmse_nominal": 62.952618637142876,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 33.85925678594066,
+   "rmse_metal_pi": 11.614502375774318,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 7,
+   "clip": true,
+   "rmse_nominal": 62.952618637142876,
+   "rmse_ridge": 123.75753632061961,
+   "rmse_mlp": 106.7891019329353,
+   "rmse_mlp_refit": 91.13225276523109,
+   "rmse_metal_v2": 33.85925678594066,
+   "rmse_metal_pi": 11.614502375774318,
+   "clip_frac_ridge": 0.952,
+   "clip_frac_mlp": 0.946,
+   "clip_frac_mlp_refit": 0.9713333333333334,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 8,
+   "clip": false,
+   "rmse_nominal": 62.68559029410044,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 33.61205274937993,
+   "rmse_metal_pi": 11.538451680555035,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 8,
+   "clip": true,
+   "rmse_nominal": 62.68559029410044,
+   "rmse_ridge": 121.32750705129347,
+   "rmse_mlp": 102.2497359489966,
+   "rmse_mlp_refit": 84.49674236837252,
+   "rmse_metal_v2": 33.61205274937993,
+   "rmse_metal_pi": 11.538451680555035,
+   "clip_frac_ridge": 0.9426666666666667,
+   "clip_frac_mlp": 0.9166666666666666,
+   "clip_frac_mlp_refit": 0.9686666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 9,
+   "clip": false,
+   "rmse_nominal": 62.696287190510645,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 33.00652607616688,
+   "rmse_metal_pi": 12.199966873312555,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy payload 1.2 kg",
+   "seed": 9,
+   "clip": true,
+   "rmse_nominal": 62.696287190510645,
+   "rmse_ridge": 120.90711035691439,
+   "rmse_mlp": 125.05394949767465,
+   "rmse_mlp_refit": 89.65210461438565,
+   "rmse_metal_v2": 33.00652607616688,
+   "rmse_metal_pi": 12.199966873312555,
+   "clip_frac_ridge": 0.9326666666666666,
+   "clip_frac_mlp": 0.9193333333333333,
+   "clip_frac_mlp_refit": 0.972,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 0,
+   "clip": false,
+   "rmse_nominal": 55.944395300395065,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 136.57350575343366,
+   "rmse_metal_v2": 10.821603217248322,
+   "rmse_metal_pi": 9.736467192586723,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 0,
+   "clip": true,
+   "rmse_nominal": 55.944395300395065,
+   "rmse_ridge": 124.21018724701244,
+   "rmse_mlp": 111.53512473094678,
+   "rmse_mlp_refit": 91.66818553085018,
+   "rmse_metal_v2": 10.821603217248322,
+   "rmse_metal_pi": 9.736467192586723,
+   "clip_frac_ridge": 0.9053333333333333,
+   "clip_frac_mlp": 0.9046666666666666,
+   "clip_frac_mlp_refit": 0.9326666666666666,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 1,
+   "clip": false,
+   "rmse_nominal": 55.82230677103009,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 96.07514851698718,
+   "rmse_metal_v2": 10.762989450083554,
+   "rmse_metal_pi": 9.794382322766388,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 1,
+   "clip": true,
+   "rmse_nominal": 55.82230677103009,
+   "rmse_ridge": 126.62945538999747,
+   "rmse_mlp": 112.23374450510484,
+   "rmse_mlp_refit": 80.42663060965415,
+   "rmse_metal_v2": 10.762989450083554,
+   "rmse_metal_pi": 9.794382322766388,
+   "clip_frac_ridge": 0.9226666666666666,
+   "clip_frac_mlp": 0.9013333333333333,
+   "clip_frac_mlp_refit": 0.926,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 2,
+   "clip": false,
+   "rmse_nominal": 55.87737976317886,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 10.563444263693205,
+   "rmse_metal_pi": 9.700945154189306,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 2,
+   "clip": true,
+   "rmse_nominal": 55.87737976317886,
+   "rmse_ridge": 125.75358238678776,
+   "rmse_mlp": 112.95932569165095,
+   "rmse_mlp_refit": 79.91682678274111,
+   "rmse_metal_v2": 10.563444263693205,
+   "rmse_metal_pi": 9.700945154189306,
+   "clip_frac_ridge": 0.9086666666666666,
+   "clip_frac_mlp": 0.9086666666666666,
+   "clip_frac_mlp_refit": 0.9306666666666666,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 3,
+   "clip": false,
+   "rmse_nominal": 55.95143436127585,
+   "rmse_ridge": null,
+   "rmse_mlp": 172.87493156559023,
+   "rmse_mlp_refit": 120.42283108974846,
+   "rmse_metal_v2": 11.196003695986342,
+   "rmse_metal_pi": 9.97379043754747,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 3,
+   "clip": true,
+   "rmse_nominal": 55.95143436127585,
+   "rmse_ridge": 125.77475523772476,
+   "rmse_mlp": 120.1034358559083,
+   "rmse_mlp_refit": 81.94264094128255,
+   "rmse_metal_v2": 11.196003695986342,
+   "rmse_metal_pi": 9.97379043754747,
+   "clip_frac_ridge": 0.9186666666666666,
+   "clip_frac_mlp": 0.934,
+   "clip_frac_mlp_refit": 0.9473333333333334,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 4,
+   "clip": false,
+   "rmse_nominal": 56.03392482292472,
+   "rmse_ridge": null,
+   "rmse_mlp": 174.8163294909512,
+   "rmse_mlp_refit": 118.54410761584919,
+   "rmse_metal_v2": 10.9112827166253,
+   "rmse_metal_pi": 10.048352795510528,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 4,
+   "clip": true,
+   "rmse_nominal": 56.03392482292472,
+   "rmse_ridge": 121.82040042197708,
+   "rmse_mlp": 119.7200502855075,
+   "rmse_mlp_refit": 92.38051953004428,
+   "rmse_metal_v2": 10.9112827166253,
+   "rmse_metal_pi": 10.048352795510528,
+   "clip_frac_ridge": 0.9133333333333333,
+   "clip_frac_mlp": 0.932,
+   "clip_frac_mlp_refit": 0.9553333333333334,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 5,
+   "clip": false,
+   "rmse_nominal": 55.9010945431729,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 10.845340856104025,
+   "rmse_metal_pi": 9.911839632115312,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 5,
+   "clip": true,
+   "rmse_nominal": 55.9010945431729,
+   "rmse_ridge": 122.73713387870804,
+   "rmse_mlp": 112.43345910211524,
+   "rmse_mlp_refit": 89.71296802219165,
+   "rmse_metal_v2": 10.845340856104025,
+   "rmse_metal_pi": 9.911839632115312,
+   "clip_frac_ridge": 0.9113333333333333,
+   "clip_frac_mlp": 0.8573333333333333,
+   "clip_frac_mlp_refit": 0.95,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 6,
+   "clip": false,
+   "rmse_nominal": 55.820768380283106,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 10.874775252628288,
+   "rmse_metal_pi": 10.000245667924307,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 6,
+   "clip": true,
+   "rmse_nominal": 55.820768380283106,
+   "rmse_ridge": 127.18554528222606,
+   "rmse_mlp": 113.16022782788242,
+   "rmse_mlp_refit": 82.8651518829349,
+   "rmse_metal_v2": 10.874775252628288,
+   "rmse_metal_pi": 10.000245667924307,
+   "clip_frac_ridge": 0.928,
+   "clip_frac_mlp": 0.918,
+   "clip_frac_mlp_refit": 0.9326666666666666,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 7,
+   "clip": false,
+   "rmse_nominal": 55.88763585608382,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 10.574328760269232,
+   "rmse_metal_pi": 9.502903791491644,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 7,
+   "clip": true,
+   "rmse_nominal": 55.88763585608382,
+   "rmse_ridge": 127.0042462783342,
+   "rmse_mlp": 114.01525188620802,
+   "rmse_mlp_refit": 71.5870734517269,
+   "rmse_metal_v2": 10.574328760269232,
+   "rmse_metal_pi": 9.502903791491644,
+   "clip_frac_ridge": 0.9173333333333333,
+   "clip_frac_mlp": 0.9166666666666666,
+   "clip_frac_mlp_refit": 0.9206666666666666,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 8,
+   "clip": false,
+   "rmse_nominal": 55.81486074647167,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 111.2355769961928,
+   "rmse_metal_v2": 10.46801920274804,
+   "rmse_metal_pi": 9.604730737431801,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 8,
+   "clip": true,
+   "rmse_nominal": 55.81486074647167,
+   "rmse_ridge": 125.78109523371297,
+   "rmse_mlp": 111.90823622894388,
+   "rmse_mlp_refit": 84.85529910306951,
+   "rmse_metal_v2": 10.46801920274804,
+   "rmse_metal_pi": 9.604730737431801,
+   "clip_frac_ridge": 0.9186666666666666,
+   "clip_frac_mlp": 0.902,
+   "clip_frac_mlp_refit": 0.9313333333333333,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 9,
+   "clip": false,
+   "rmse_nominal": 55.91845716649533,
+   "rmse_ridge": null,
+   "rmse_mlp": 177.29658985290078,
+   "rmse_mlp_refit": 128.73053049349235,
+   "rmse_metal_v2": 11.00029073996931,
+   "rmse_metal_pi": 10.146219456235283,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Heavy drone 3.0 kg",
+   "seed": 9,
+   "clip": true,
+   "rmse_nominal": 55.91845716649533,
+   "rmse_ridge": 124.13465716971564,
+   "rmse_mlp": 117.75004607173226,
+   "rmse_mlp_refit": 89.15293310764606,
+   "rmse_metal_v2": 11.00029073996931,
+   "rmse_metal_pi": 10.146219456235283,
+   "clip_frac_ridge": 0.91,
+   "clip_frac_mlp": 0.9193333333333333,
+   "clip_frac_mlp_refit": 0.9486666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 0,
+   "clip": false,
+   "rmse_nominal": 16.068324271941457,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 105.85393814513135,
+   "rmse_metal_v2": 6.216460540346128,
+   "rmse_metal_pi": 5.943638855909529,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 0,
+   "clip": true,
+   "rmse_nominal": 16.068324271941457,
+   "rmse_ridge": 79.12752633478073,
+   "rmse_mlp": 72.86532418856001,
+   "rmse_mlp_refit": 57.706218886907735,
+   "rmse_metal_v2": 6.216460540346128,
+   "rmse_metal_pi": 5.943638855909529,
+   "clip_frac_ridge": 0.9453333333333334,
+   "clip_frac_mlp": 0.956,
+   "clip_frac_mlp_refit": 0.9513333333333334,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 1,
+   "clip": false,
+   "rmse_nominal": 16.10206320803509,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 104.4441967222288,
+   "rmse_metal_v2": 6.405681052405836,
+   "rmse_metal_pi": 6.314983875345424,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 1,
+   "clip": true,
+   "rmse_nominal": 16.10206320803509,
+   "rmse_ridge": 73.64043155652189,
+   "rmse_mlp": 69.83329084284026,
+   "rmse_mlp_refit": 62.267695677342,
+   "rmse_metal_v2": 6.405681052405836,
+   "rmse_metal_pi": 6.314983875345424,
+   "clip_frac_ridge": 0.966,
+   "clip_frac_mlp": 0.9186666666666666,
+   "clip_frac_mlp_refit": 0.898,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 2,
+   "clip": false,
+   "rmse_nominal": 16.026057979090822,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 97.00377535319551,
+   "rmse_metal_v2": 6.300148937210401,
+   "rmse_metal_pi": 6.056455392928698,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 2,
+   "clip": true,
+   "rmse_nominal": 16.026057979090822,
+   "rmse_ridge": 74.81061231172676,
+   "rmse_mlp": 73.01311650173682,
+   "rmse_mlp_refit": 63.05207073925752,
+   "rmse_metal_v2": 6.300148937210401,
+   "rmse_metal_pi": 6.056455392928698,
+   "clip_frac_ridge": 0.954,
+   "clip_frac_mlp": 0.934,
+   "clip_frac_mlp_refit": 0.9146666666666666,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 3,
+   "clip": false,
+   "rmse_nominal": 16.97300272400468,
+   "rmse_ridge": null,
+   "rmse_mlp": 136.8898273239741,
+   "rmse_mlp_refit": 106.44567001111413,
+   "rmse_metal_v2": 7.683280791487674,
+   "rmse_metal_pi": 7.192813787477192,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 3,
+   "clip": true,
+   "rmse_nominal": 16.97300272400468,
+   "rmse_ridge": 78.3123548291041,
+   "rmse_mlp": 77.72517608560923,
+   "rmse_mlp_refit": 70.51441881729058,
+   "rmse_metal_v2": 7.683280791487674,
+   "rmse_metal_pi": 7.192813787477192,
+   "clip_frac_ridge": 0.9666666666666667,
+   "clip_frac_mlp": 0.9666666666666667,
+   "clip_frac_mlp_refit": 0.9513333333333334,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 4,
+   "clip": false,
+   "rmse_nominal": 16.52041757647826,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 94.51561741147188,
+   "rmse_metal_v2": 6.391487475591904,
+   "rmse_metal_pi": 6.284355521573465,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 4,
+   "clip": true,
+   "rmse_nominal": 16.52041757647826,
+   "rmse_ridge": 78.81262157111493,
+   "rmse_mlp": 76.35535057952053,
+   "rmse_mlp_refit": 66.70653526776366,
+   "rmse_metal_v2": 6.391487475591904,
+   "rmse_metal_pi": 6.284355521573465,
+   "clip_frac_ridge": 0.982,
+   "clip_frac_mlp": 0.9813333333333333,
+   "clip_frac_mlp_refit": 0.952,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 5,
+   "clip": false,
+   "rmse_nominal": 16.498175808149085,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 106.9113817845056,
+   "rmse_metal_v2": 7.2071894776540955,
+   "rmse_metal_pi": 6.8488073124119895,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 5,
+   "clip": true,
+   "rmse_nominal": 16.498175808149085,
+   "rmse_ridge": 76.104973938511,
+   "rmse_mlp": 78.41473683851966,
+   "rmse_mlp_refit": 67.23150144910194,
+   "rmse_metal_v2": 7.2071894776540955,
+   "rmse_metal_pi": 6.8488073124119895,
+   "clip_frac_ridge": 0.9626666666666667,
+   "clip_frac_mlp": 0.9593333333333334,
+   "clip_frac_mlp_refit": 0.936,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 6,
+   "clip": false,
+   "rmse_nominal": 16.237852360077877,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 87.66443100868493,
+   "rmse_metal_v2": 7.238221381370471,
+   "rmse_metal_pi": 6.390573703224126,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 6,
+   "clip": true,
+   "rmse_nominal": 16.237852360077877,
+   "rmse_ridge": 76.6184159513247,
+   "rmse_mlp": 72.8748030768059,
+   "rmse_mlp_refit": 64.98541060022262,
+   "rmse_metal_v2": 7.238221381370471,
+   "rmse_metal_pi": 6.390573703224126,
+   "clip_frac_ridge": 0.9726666666666667,
+   "clip_frac_mlp": 0.898,
+   "clip_frac_mlp_refit": 0.908,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 7,
+   "clip": false,
+   "rmse_nominal": 17.268622396493708,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 8.011226946376745,
+   "rmse_metal_pi": 7.181157337580781,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 7,
+   "clip": true,
+   "rmse_nominal": 17.268622396493708,
+   "rmse_ridge": 78.35477278917344,
+   "rmse_mlp": 73.54410369010716,
+   "rmse_mlp_refit": 64.44701164199364,
+   "rmse_metal_v2": 8.011226946376745,
+   "rmse_metal_pi": 7.181157337580781,
+   "clip_frac_ridge": 0.9726666666666667,
+   "clip_frac_mlp": 0.9653333333333334,
+   "clip_frac_mlp_refit": 0.9426666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 8,
+   "clip": false,
+   "rmse_nominal": 16.33196831342043,
+   "rmse_ridge": null,
+   "rmse_mlp": 143.9463781173023,
+   "rmse_mlp_refit": 83.24518501904893,
+   "rmse_metal_v2": 6.895222082078313,
+   "rmse_metal_pi": 6.3751126366144755,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 8,
+   "clip": true,
+   "rmse_nominal": 16.33196831342043,
+   "rmse_ridge": 77.04627198552103,
+   "rmse_mlp": 73.59297412584715,
+   "rmse_mlp_refit": 66.73444306561447,
+   "rmse_metal_v2": 6.895222082078313,
+   "rmse_metal_pi": 6.3751126366144755,
+   "clip_frac_ridge": 0.9726666666666667,
+   "clip_frac_mlp": 0.9706666666666667,
+   "clip_frac_mlp_refit": 0.9633333333333334,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 9,
+   "clip": false,
+   "rmse_nominal": 15.924309312343002,
+   "rmse_ridge": null,
+   "rmse_mlp": 130.09800705961004,
+   "rmse_mlp_refit": 77.45593157759488,
+   "rmse_metal_v2": 6.168636052793363,
+   "rmse_metal_pi": 5.805874825699125,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Fast 2x",
+   "seed": 9,
+   "clip": true,
+   "rmse_nominal": 15.924309312343002,
+   "rmse_ridge": 80.91944205282745,
+   "rmse_mlp": 74.94686177602338,
+   "rmse_mlp_refit": 68.46445083325709,
+   "rmse_metal_v2": 6.168636052793363,
+   "rmse_metal_pi": 5.805874825699125,
+   "clip_frac_ridge": 0.97,
+   "clip_frac_mlp": 0.9673333333333334,
+   "clip_frac_mlp_refit": 0.948,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 0,
+   "clip": false,
+   "rmse_nominal": 105.44466262424488,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 40.725885219713916,
+   "rmse_metal_pi": 25.88781496237952,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 0,
+   "clip": true,
+   "rmse_nominal": 105.44466262424488,
+   "rmse_ridge": 161.18899355256397,
+   "rmse_mlp": 154.48495954495306,
+   "rmse_mlp_refit": 116.47055960506817,
+   "rmse_metal_v2": 40.725885219713916,
+   "rmse_metal_pi": 25.88781496237952,
+   "clip_frac_ridge": 0.9473333333333334,
+   "clip_frac_mlp": 0.9306666666666666,
+   "clip_frac_mlp_refit": 0.9926666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 1,
+   "clip": false,
+   "rmse_nominal": 105.3843261248939,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 41.060929944838,
+   "rmse_metal_pi": 25.738181625770935,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 1,
+   "clip": true,
+   "rmse_nominal": 105.3843261248939,
+   "rmse_ridge": 150.27275852372796,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 115.6994197341379,
+   "rmse_metal_v2": 41.060929944838,
+   "rmse_metal_pi": 25.738181625770935,
+   "clip_frac_ridge": 0.924,
+   "clip_frac_mlp": 0.908,
+   "clip_frac_mlp_refit": 0.9946666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 2,
+   "clip": false,
+   "rmse_nominal": 105.36152186161749,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 41.20101162975385,
+   "rmse_metal_pi": 25.636051908210085,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 2,
+   "clip": true,
+   "rmse_nominal": 105.36152186161749,
+   "rmse_ridge": 157.2960526898649,
+   "rmse_mlp": 165.27207656344595,
+   "rmse_mlp_refit": 117.11214676600099,
+   "rmse_metal_v2": 41.20101162975385,
+   "rmse_metal_pi": 25.636051908210085,
+   "clip_frac_ridge": 0.9313333333333333,
+   "clip_frac_mlp": 0.92,
+   "clip_frac_mlp_refit": 0.992,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 3,
+   "clip": false,
+   "rmse_nominal": 105.40825502130386,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 40.92517440583454,
+   "rmse_metal_pi": 25.772514223632744,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 3,
+   "clip": true,
+   "rmse_nominal": 105.40825502130386,
+   "rmse_ridge": 156.140811483633,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 117.11372493529535,
+   "rmse_metal_v2": 40.92517440583454,
+   "rmse_metal_pi": 25.772514223632744,
+   "clip_frac_ridge": 0.9406666666666667,
+   "clip_frac_mlp": 0.8933333333333333,
+   "clip_frac_mlp_refit": 0.9933333333333333,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 4,
+   "clip": false,
+   "rmse_nominal": 105.464508037914,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 41.09678625389809,
+   "rmse_metal_pi": 25.689253919498828,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 4,
+   "clip": true,
+   "rmse_nominal": 105.464508037914,
+   "rmse_ridge": 151.83538991060328,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 119.37656829480055,
+   "rmse_metal_v2": 41.09678625389809,
+   "rmse_metal_pi": 25.689253919498828,
+   "clip_frac_ridge": 0.9253333333333333,
+   "clip_frac_mlp": 0.9153333333333333,
+   "clip_frac_mlp_refit": 0.994,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 5,
+   "clip": false,
+   "rmse_nominal": 105.42322906154935,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 41.40161855323258,
+   "rmse_metal_pi": 25.779054433536913,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 5,
+   "clip": true,
+   "rmse_nominal": 105.42322906154935,
+   "rmse_ridge": 152.5845504654774,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 117.52277273271454,
+   "rmse_metal_v2": 41.40161855323258,
+   "rmse_metal_pi": 25.779054433536913,
+   "clip_frac_ridge": 0.9053333333333333,
+   "clip_frac_mlp": 0.9126666666666666,
+   "clip_frac_mlp_refit": 0.9926666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 6,
+   "clip": false,
+   "rmse_nominal": 105.2706172968159,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 41.3298544230998,
+   "rmse_metal_pi": 25.620052197663863,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 6,
+   "clip": true,
+   "rmse_nominal": 105.2706172968159,
+   "rmse_ridge": 154.13691525183347,
+   "rmse_mlp": 159.88747283052888,
+   "rmse_mlp_refit": 117.05603070686246,
+   "rmse_metal_v2": 41.3298544230998,
+   "rmse_metal_pi": 25.620052197663863,
+   "clip_frac_ridge": 0.9346666666666666,
+   "clip_frac_mlp": 0.912,
+   "clip_frac_mlp_refit": 0.9946666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 7,
+   "clip": false,
+   "rmse_nominal": 105.40610485579789,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 41.03006497116019,
+   "rmse_metal_pi": 25.51827265150327,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 7,
+   "clip": true,
+   "rmse_nominal": 105.40610485579789,
+   "rmse_ridge": 155.51765573903765,
+   "rmse_mlp": 160.97920682422722,
+   "rmse_mlp_refit": 115.36271931800022,
+   "rmse_metal_v2": 41.03006497116019,
+   "rmse_metal_pi": 25.51827265150327,
+   "clip_frac_ridge": 0.9326666666666666,
+   "clip_frac_mlp": 0.9033333333333333,
+   "clip_frac_mlp_refit": 0.9946666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 8,
+   "clip": false,
+   "rmse_nominal": 105.44728702349373,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 41.230381015213325,
+   "rmse_metal_pi": 25.628636716689783,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 8,
+   "clip": true,
+   "rmse_nominal": 105.44728702349373,
+   "rmse_ridge": 151.75700559664196,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": 111.44728238748208,
+   "rmse_metal_v2": 41.230381015213325,
+   "rmse_metal_pi": 25.628636716689783,
+   "clip_frac_ridge": 0.9313333333333333,
+   "clip_frac_mlp": 0.9453333333333334,
+   "clip_frac_mlp_refit": 0.9926666666666667,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 9,
+   "clip": false,
+   "rmse_nominal": 105.40106617575238,
+   "rmse_ridge": null,
+   "rmse_mlp": null,
+   "rmse_mlp_refit": null,
+   "rmse_metal_v2": 41.09216367928845,
+   "rmse_metal_pi": 25.81684229777728,
+   "unclipped_identical": true
+  },
+  {
+   "condition": "Everything OOD",
+   "seed": 9,
+   "clip": true,
+   "rmse_nominal": 105.40106617575238,
+   "rmse_ridge": 152.78555850905008,
+   "rmse_mlp": 161.50627733487872,
+   "rmse_mlp_refit": 115.20491534882436,
+   "rmse_metal_v2": 41.09216367928845,
+   "rmse_metal_pi": 25.81684229777728,
+   "clip_frac_ridge": 0.9293333333333333,
+   "clip_frac_mlp": 0.9026666666666666,
+   "clip_frac_mlp_refit": 0.9933333333333333,
+   "unclipped_identical": true
+  }
+ ]
+}

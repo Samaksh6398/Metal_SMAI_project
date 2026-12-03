@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Data and reproductions (rebuilt by scripts/; results/ holds what the slides used)
+/datasets
+/rerun/
+/report/
+# Local scratch output (snapshots, smoke-test videos, the lab's Record button)
+/snaps/
+/tmp/
+/videos/recordings/
+
+# Editors, OS, Streamlit secrets
+.vscode/
+.idea/
+.DS_Store
+.streamlit/secrets.toml
+

@@ -1,0 +1,121 @@
+{
+ "name": "oracle_trl",
+ "dt": 0.01,
+ "substeps": 4,
+ "gravity": 9.81,
+ "arm_mount_body": [
+  0.0,
+  0.0,
+  -0.08
+ ],
+ "joint_axis_body": [
+  0.0,
+  1.0,
+  0.0
+ ],
+ "link1_length": 0.12,
+ "link2_length": 0.16,
+ "link1_com": 0.05,
+ "link2_com": 0.1,
+ "link_radius": 0.015,
+ "base_mass": 2.2,
+ "base_com_body": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "base_inertia": [
+  0.035,
+  0.035,
+  0.06
+ ],
+ "link1_mass": 0.22,
+ "link2_mass": 0.3,
+ "linear_drag": 0.2,
+ "quadratic_drag": 0.08,
+ "angular_damping": 0.03,
+ "joint_viscous": 0.025,
+ "joint_coulomb": 0.015,
+ "eps_fric": 0.05,
+ "pi_scale": {
+  "mass": 0.3,
+  "first_moment": 0.03,
+  "inertia": 0.003,
+  "wind": 1.0
+ },
+ "p_scale": 0.3,
+ "payload_max": 1.5,
+ "mass_lo_factor": 0.8,
+ "sensor": {
+  "gyro_rad_s": 0.005,
+  "accel_m_s2": 0.3,
+  "accel_lpf_hz": 30.0,
+  "servo_vel_rad_s": 0.02,
+  "servo_pos_rad": 0.002,
+  "mocap_pos_m": 0.002,
+  "mocap_vel_m_s": 0.03,
+  "kf_jerk": 0.3,
+  "wdot_lag_steps": 15
+ },
+ "fir_taps": 48,
+ "lam": [
+  1.5,
+  1.5,
+  1.5,
+  0.0,
+  0.0
+ ],
+ "kd": [
+  4.0,
+  4.0,
+  4.0,
+  0.0,
+  0.0
+ ],
+ "asmc_gamma": 5.0,
+ "asmc_kappa": 0.5,
+ "asmc_phi": 0.5,
+ "asmc_smax": 1.0,
+ "servo_kp": [
+  3.0,
+  2.5
+ ],
+ "servo_kd": [
+  0.15,
+  0.1
+ ],
+ "att_kR": [
+  64.0,
+  64.0,
+  25.0
+ ],
+ "att_kw": [
+  12.0,
+  12.0,
+  8.0
+ ],
+ "att_kiR": [
+  20.0,
+  20.0,
+  5.0
+ ],
+ "att_i_clamp": 0.5,
+ "att_payload_guess": 0.15,
+ "u_min": [
+  0.0,
+  -4.0,
+  -4.0,
+  -2.0,
+  -3.0,
+  -3.0
+ ],
+ "u_max": [
+  60.0,
+  4.0,
+  4.0,
+  2.0,
+  3.0,
+  3.0
+ ],
+ "divergence_m": 5.0
+}

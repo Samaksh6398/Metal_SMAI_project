@@ -1,0 +1,7 @@
+train_00: 300 episodes x 30 s, seed 9000, picks/episode 1-2 (mean 1.03), tracking error median 0.080 m max 0.81 m, sim 217s total 220s -> datasets/oracle_pickdrop/train/train_00.npz
+train_01: 300 episodes x 30 s, seed 9001, picks/episode 1-2 (mean 1.07), tracking error median 0.079 m max 0.74 m, sim 609s total 612s -> datasets/oracle_pickdrop/train/train_01.npz
+train: 2 shards, 600 / 600 episodes kept (tilt < 60 deg, drift < 2 m)
+val_00: 100 episodes x 30 s, seed 9100, picks/episode 1-2 (mean 1.05), tracking error median 0.078 m max 0.74 m, sim 431s total 432s -> datasets/oracle_pickdrop/val/val_00.npz
+val: 1 shards, 100 / 100 episodes kept (tilt < 60 deg, drift < 2 m)
+test_id_00: 200 episodes x 30 s, seed 9200, picks/episode 1-2 (mean 1.04), tracking error median 0.080 m max 0.82 m, sim 884s total 887s -> datasets/oracle_pickdrop/test_id/test_id_00.npz
+test_id: 1 shards, 200 / 200 episodes kept (tilt < 60 deg, drift < 2 m)
